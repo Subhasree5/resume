@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #e5e7eb;
+}
+
+.resume {
+    display: flex;
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    border-radius: 12px;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 25%;
+    text-align: center;
+}
+
+.left img {
+    width: 140px;
+    height: 140px; /* Make it square for circular effect */
+    object-fit: cover;
+    border-radius: 50%; /* Makes profile photo circular */
+    border: 2px solid #f59e0b; /* Optional border around photo */
+}
+
+/* RIGHT SIDE */
+.right {
+    width: 75%;
+    padding-left: 50px;
+}
+
+.right h1 {
+    color: #f59e0b;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.right h3 {
+    color: #cbd5f5;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.right h2 {
+    color: #f59e0b;
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.right ul {
+    padding-left: 20px;
+}
+
+.right ul li {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+.right p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #e5e7eb;
+}
+
+/* Bottom Section */
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.contact, .socials {
+    width: 45%;
+}
+
+.contact p, .socials p {
+    font-size: 14px;
+    margin: 6px 0;
+    color: #38bdf8;
+}
